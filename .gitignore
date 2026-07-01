@@ -1,0 +1,40 @@
+# ============ Keil MDK / ARMCC 编译产物 ============
+*.o
+*.d
+*.crf
+*.dep
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.iex
+*.htm
+*.sct
+*.scvd
+*.bak
+*.orig
+
+# Keil 用户设置（每台电脑不同）
+*.uvguix.*
+
+# 编译输出目录
+MDK-ARM/RAM/
+MDK-ARM/Flash/
+MDK-ARM/DebugConfig/
+Listings/
+Objects/
+
+# ============ STM32CubeMX ============
+.mxproject
+
+# ============ 截图（调试用，无需版本控制） ============
+屏幕截图*.png
+
+# ============ 系统文件 ============
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
